@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/artifacts/
+.sdk/
+.vs/
+component-archives/
+*.user
+*.pfx
+*.pem
+.env

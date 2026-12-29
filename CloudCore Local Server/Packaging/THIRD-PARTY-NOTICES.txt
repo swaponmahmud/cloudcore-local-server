@@ -1,0 +1,27 @@
+CloudCore Local Server uses separate, unmodified third-party packages.
+Each archive contains its upstream notices and license files. When extracted,
+these files remain in the component directory.
+
+PHP 8.4.28.  PHP License.
+https://www.php.net/license/
+https://www.php.net/releases/
+
+MariaDB Community Server 11.4.14.  GNU GPL version 2.
+https://archive.mariadb.org/mariadb-11.4.14/source/mariadb-11.4.14.tar.gz
+
+MySQL Community Server 8.4.13.1.  GNU GPL version 2 with additional permissions
+described in the included LICENSE file.
+https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.1.tar.gz
+
+Apache HTTP Server 2.4.71.  Apache License 2.0.
+Windows build published by Apache Lounge, with additional third-party notices
+in the distribution.
+https://www.apachelounge.com/download/
+https://archive.apache.org/dist/httpd/
+
+Nginx 1.30.8.  Two-clause BSD license and bundled third-party notices.
+https://nginx.org/download/
+
+phpMyAdmin 5.2.3.  GNU GPL version 2 and bundled third-party notices.
+https://www.phpmyadmin.net/files/5.2.3/
+https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-source.tar.xz
